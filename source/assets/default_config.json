@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "topic": "",
+    "platform": "douyin",
+    "language": "zh-CN"
+  },
+  "creative": {
+    "mode": "auto",
+    "style": "auto",
+    "reference_policy": "preserve_user_inputs"
+  },
+  "video": {
+    "model": "seedance 2.0 fast",
+    "aspect_ratio": "9:16",
+    "total_duration_seconds": null,
+    "count": 1,
+    "batch_size": 2,
+    "segments": []
+  },
+  "audio": {
+    "voice": "auto",
+    "music": "auto",
+    "subtitles": false
+  },
+  "post": {
+    "concat": true,
+    "cover": true,
+    "publish_copy": true
+  },
+  "publishing": {
+    "auto_publish": false,
+    "activity": ""
+  }
+}
